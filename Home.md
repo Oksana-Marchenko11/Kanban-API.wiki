@@ -18,33 +18,34 @@ Welcome to the Kanban-API wiki!
 Щось видалити: npm uninstall;
 Зупинити проект: ctr + c;
 
-# YARN/////////////////////////////////////////////////////////////////////////
+# YARN
 Коли встановлюється Node.js, то становлюється npm автоматично.
 якщо треба YARN, то встановити його глобально: npm i -g yarn;
 Команда yarn = yarn install = встановити всі залежні пакети;
 Команди: yarn add, yarn remove, yarn dev;
-//////////////////////////////////////////////////////////////////////////////
 
-# EXPORTS -IMPORTS////////////////////////////////////////////////////////////////////
-## COMMON JS////////////////////////////////////////////////////////////////
-### Лише 1 експорт:
+# EXPORTS/IMPORTS
+## COMMON JS
+### Export
+Лише 1 експорт:
 module.exports = {categories, products};
 
-### Якщо імпорт з npm пакету:
+### Import
+Якщо імпорт з npm пакету:
 const nodemon = require("nodemon");
 
 ### Якщо з файлу:
 відносний шлях:
-const X(як хочу) = require("./...");
+const  = require("./...");
 Імпорти з require можна писати будь-де.
 
-## ES 6 МОДУЛІ///////////////////////////////////////////////////////////////////////
+## ES6 МОДУЛІ
 В packedge.json 
 пишемо: "type": "module";
-Обовязково розширення .js;
+Обовязково розширення .js!;
 
-Часто в папці створюють файл index.js і звідти роблять реексаорт:
-
-export{default as getmounth}from "./.getmounth";
-
+Часто в папці створюють файл index.js і звідти реекспорт:
+export{default as getmounth}from "./getmounth";
+export{default as getYears}from "./getYear";
+import {isYear} from "./назва папки.index.js"
 
