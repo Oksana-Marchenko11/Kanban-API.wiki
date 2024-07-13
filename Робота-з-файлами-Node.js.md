@@ -46,7 +46,7 @@ fs.unlink(path); //delete file.
 ```
 
 # робота з файлом з JSON:
-* Видалення:
+###  Видалення:
 ```js
 const deleteMoviebyId = async(id) => {
   const movies = await getAllMovie();
@@ -58,5 +58,20 @@ const deleteMoviebyId = async(id) => {
   await movies.updatemovies(movies);
   return result;
 }
+```
+### Заміна:
+```js
+const updateMoviebyId = async(id, data) => {
+  const movies = await getAllMovie();
+  const index = movies.findIndex(item => item.id === id);
+  if(index === -1){
+    return null;
+  }
+  movies[index] = {...movies[index], ...data};
+  await updateMovie(movies);
+  return movies[index];
+}
+```
+
 
 
