@@ -45,6 +45,18 @@ fs.writeFile**(шлях,"text"); //result->underfind, все перезапиш�
 fs.unlink(path); //delete file.
 ```
 
-
+# робота з файлом з JSON:
+* Видалення:
+```js
+const deleteMoviebyId = async(id) => {
+  const movies = await getAllMovie();
+  const index = movies.findIndex(item => item.id === id);
+  if(index === -1){
+    return null;
+  }
+  const [result] = movies.splice(index,1); //деструктуризація масиву, який ми отримали з методу splice(лише 1 елемент буде в масиві)
+  await movies.updatemovies(movies);
+  return result;
+}
 
 
