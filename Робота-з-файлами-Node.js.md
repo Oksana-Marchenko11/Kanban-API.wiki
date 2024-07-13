@@ -45,7 +45,13 @@ fs.writeFile**(шлях,"text"); //result->underfind, все перезапиш�
 fs.unlink(path); //delete file.
 ```
 
-# робота з файлом з JSON:
+# Робота з файлом з JSON (приклад):
+```js
+const getAllMovie = async() => {
+  const data = await fs.readFile(moviePath, "utf-8");
+  return JSON.parse(data);
+  }
+```
 ###  Видалення:
 ```js
 const deleteMoviebyId = async(id) => {
@@ -72,6 +78,7 @@ const updateMoviebyId = async(id, data) => {
   return movies[index];
 }
 ```
+
 
 
 
