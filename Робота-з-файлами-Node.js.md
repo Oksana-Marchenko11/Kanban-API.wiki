@@ -14,19 +14,19 @@ fs.readFile(шлях до файлу)
 .catch(error=>console.log(error.messege));
 Але, щоб отримати дані треба then в theni, тому треба асинхронну функцію:
 const func = async()=>{
-const buffer = await fs.readFilre(path)
+const buffer = await ****fs.readFilre****(path)
 const text = buffer.toString}
 Або:
 const func = async()=>{
-const text = await fs.readFilre(path).txt, "utf-8};
+const text = await **fs.readFilre**(path).txt, "utf-8};
 
 Щоб точно знати, яка система кодування: import DetectFileEncondingAndLangague from "detect-file-encoding-and-langague"
 і передати шлях до файлу.
 
-fs.append(шлях,"text"). result->underfind, текст допишется після останнього символу
-fs.writeFile(шлях,"text"). result->underfind, все перезапишеться.
+**fs.append**(шлях,"text"). result->underfind, текст допишется після останнього символу
+**fs.writeFile**(шлях,"text"). result->underfind, все перезапишеться.
 Якщо нема файлу в папці при додаванні чи перезаписі => створиться і запишеться.
-fs.unlink(path)-delete file.
+**fs.unlink**(path)-delete file.
 
 
 
