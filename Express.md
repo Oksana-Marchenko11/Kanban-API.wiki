@@ -62,3 +62,6 @@ animalRouter.get("api/animals", (req, res) => {
 animalRouter.get("/", (req, res) => {
   res.json(animal);
 ```
+Як правило в роутах не пишуть анонімні функції обробники типу: (req, res) => {};
+А пишуть просто назву готової функції.
+А ці готові функції виносять в папку Controllers
