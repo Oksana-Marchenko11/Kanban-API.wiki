@@ -52,3 +52,13 @@ export default animalRouter;
 ```js
 app.use("api/animals", animalRouter);
 ```
+Оскільки ми вже прописали, що якщо на адресу "api/animals" використовувати такий обєкт роутів, то цю частину шляху можна видалити з роутів:
+```js
+Заміняємо:
+animalRouter.get("api/animals", (req, res) => {
+  res.json(animal);
+}) 
+на:
+animalRouter.get("/", (req, res) => {
+  res.json(animal);
+```
