@@ -16,7 +16,7 @@ const path1 = path.join(_dirname, "movies", "movies.json");
 ```js
 import path from "path";
 ```
-path.resolve => обєдную теж обєднує частинки шляху зі слешами, а потім на початок додає абсолютний шлях до кореня проекту!
+path.resolve => теж обєднує частинки шляху зі слешами, а потім на початок додає абсолютний шлях до кореня проекту!
 ```js
 const path1 = path.resolve("movies", "movies.json");
 ```
