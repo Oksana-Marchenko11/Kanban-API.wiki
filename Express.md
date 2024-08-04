@@ -37,3 +37,11 @@ animalRouter.get("/", (req, res) => {
   res.send("<h1>Hello World!</h1>");
 });
 ```
+Експортуємо:
+```js
+export default animalRouter;
+```
+Імпортуємо в api.js і там викликаємо для всіх шляхів, які починаються з api/animals:
+```js
+app.use("api/animals", animalRouter);
+```
