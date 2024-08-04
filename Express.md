@@ -20,4 +20,8 @@ app.get("/animals", (req, res) => {
 ```js
 import cors from "cors";
 app.use(cors());```
+Вкінці проставляємо мідлвару, якщо жоденн маршрут не підійшов:
+```js
+app.use((req, res) => res.status(404).json({ messege: "Not found" }));
+```
 
