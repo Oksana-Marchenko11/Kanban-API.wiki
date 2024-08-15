@@ -46,6 +46,7 @@ fs.unlink(path); //delete file.
 ```
 
 # Робота з файлом з JSON (приклад):
+### Отримання:
 ```js
 const getAllMovie = async() => {
   const data = await fs.readFile(moviePath, "utf-8");
