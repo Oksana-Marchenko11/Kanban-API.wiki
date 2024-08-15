@@ -53,6 +53,9 @@ const getAllMovie = async() => {
   return JSON.parse(data);
   }
 ```
+```js
+req.params ---> зберігає усі динамічні параметри
+```
 ###  Видалення:
 ```js
 const deleteMoviebyId = async(id) => {
