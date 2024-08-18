@@ -44,11 +44,11 @@ const func = async() => {
 fs.unlink(path); //delete file.
  ```
 
-### # Робота з файлом з JSON (приклад):
-### ### Отримання:
-### ```js
-### const getAllMovie = async() => {
-###   const data = await fs.readFile(moviePath, "utf-8");
+### Робота з файлом з JSON (приклад):
+### Отримання:
+```js
+const getAllMovie = async() => {
+const data = await fs.readFile(moviePath, "utf-8");
   return JSON.parse(data);
   }
 ```
