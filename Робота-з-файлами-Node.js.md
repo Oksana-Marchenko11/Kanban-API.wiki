@@ -34,27 +34,39 @@ const func = async() => {
 };
 ```
 
-Щоб точно знати, яка система кодування: import DetectFileEncondingAndLangague from "detect-file-encoding-and-langague"
+ Щоб точно знати, яка система кодування: import DetectFileEncondingAndLangague from "detect-file-encoding-and-langague"
 і передати шлях до файлу.
 ```js
-fs.append(шлях,"text"); //result->underfind, текст допишется після останнього символу
-fs.writeFile**(шлях,"text"); //result->underfind, все перезапишеться.
-```
+ fs.append(шлях,"text"); //result->underfind, текст допишется після останнього символ fs.writeFile**(шлях,"text"); //result->underfind, все перезапишеться.
+ ```
 Якщо нема файлу в папці при додаванні чи перезаписі => створиться і запишеться.
 ```js
 fs.unlink(path); //delete file.
-```
+ ```
 
-# Робота з файлом з JSON (приклад):
-### Отримання:
-```js
-const getAllMovie = async() => {
-  const data = await fs.readFile(moviePath, "utf-8");
+### # Робота з файлом з JSON (приклад):
+### ### Отримання:
+### ```js
+### const getAllMovie = async() => {
+###   const data = await fs.readFile(moviePath, "utf-8");
   return JSON.parse(data);
   }
 ```
 ```js
 req.params ---> зберігає усі динамічні параметри
+```
+### Додавання:
+```js
+export const postOne = async (data) => {
+  const family = await getAll();
+  const newMember = {
+    id: 5,
+    ...data,
+  };
+  family.push(newMember);
+  await fs.writeFile(familyPath, JSON.stringify(family, null, 2));
+  return newMember;
+};
 ```
 ###  Видалення:
 ```js
