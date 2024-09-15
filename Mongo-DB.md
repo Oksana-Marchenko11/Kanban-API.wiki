@@ -19,11 +19,13 @@ Id автоматично формується і це строка.
 1. Встановлюємо
 2. Підключаємось до бази:
  ```js
-import mongoose from "mongoose"mongoose.connect(
+import mongoose from "mongoose";
+mongoose.connect(
   "mongodb+srv://Oksana:Westwest11@cluster0.ndgsqcb.mongodb.net/**Kanban**?retryWrites=true&w=majority&appName=Cluster0"
 );;
 ```
-3. mongoose.connect(Строка підключення з бази(перша в базі даних там де Connection));
+ mongoose.connect(Строка підключення з бази(перша в базі даних там де Connection));
+process.env --- це дані змінного оточення, які на кожному компютері будуть різними.
 ```js
 mongoose
   .connect(process.env.DB_HOST)
