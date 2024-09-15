@@ -17,12 +17,14 @@ Id автоматично формується і це строка.
 ***Є npm пакет MongoDB Driver, який створили самі розробники MongoDB;
 ***Популярніша бібліотека ## Mongoose:
 1. Встановлюємо
-2. Підключаємось до бази: ***j
+2. Підключаємось до бази:
+ ```js
 import mongoose from "mongoose"mongoose.connect(
   "mongodb+srv://Oksana:Westwest11@cluster0.ndgsqcb.mongodb.net/**Kanban**?retryWrites=true&w=majority&appName=Cluster0"
 );;
+```
 3. mongoose.connect(Строка підключення з бази(перша в базі даних там де Connection));
-***js
+```js
 mongoose
   .connect(process.env.DB_HOST)
   .then(() => {
@@ -34,8 +36,7 @@ mongoose
     console.log(error.message);
     process.exit(1); // закриває всі запущені фонові процеси
   });
-**
-
+```
 Строку з секретними даними підключення не можна надсилати на Git,тому ми вказуємо її в файлі .env;
 Далі треба встановити бібліотеку dotenv, import dotenv і викликати метод dotenv.config(), який якраз до змінних оточення запише наші дані, що будуть в .env
 
